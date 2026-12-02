@@ -998,5 +998,37 @@
     "doc_number": "国办发〔2026〕29号",
     "matched_keyword": "人工智能",
     "category": "gongwen"
+  },
+  "https://www.gov.cn/zhengce/zhengceku/202611/content_7087661.htm": {
+    "url": "https://www.gov.cn/zhengce/zhengceku/202611/content_7087661.htm",
+    "title": "工业和信息化部等四部门关于印发《生物制造产业发展“十五五”规划》的通知",
+    "date": "2026.11.30",
+    "doc_number": "工信部联规〔2026〕227号",
+    "matched_keyword": "生物制造",
+    "category": "bumenfile"
+  },
+  "https://www.gov.cn/zhengce/zhengceku/202612/content_7087865.htm": {
+    "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7087865.htm",
+    "title": "住房城乡建设部等9部门关于实施“人工智能+城市治理”行动的意见",
+    "date": "2026.12.02",
+    "doc_number": "建办〔2026〕71号",
+    "matched_keyword": "人工智能",
+    "category": "bumenfile"
+  },
+  "https://www.gov.cn/zhengce/zhengceku/202612/content_7087890.htm": {
+    "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7087890.htm",
+    "title": "工业和信息化部办公厅关于开展“智赋万企”人工智能赋能中小企业全国行活动的通知",
+    "date": "2026.12.02",
+    "doc_number": "工信厅企业函〔2026〕531号",
+    "matched_keyword": "人工智能",
+    "category": "bumenfile"
+  },
+  "https://www.gov.cn/zhengce/zhengceku/202612/content_7087894.htm": {
+    "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7087894.htm",
+    "title": "工业和信息化部中小企业局关于印发《中小企业人工智能应用参考读本（2026年版）》的通知",
+    "date": "2026.12.02",
+    "doc_number": "工企业函〔2026〕383号",
+    "matched_keyword": "人工智能",
+    "category": "bumenfile"
   }
 }
