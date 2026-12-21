@@ -4,8 +4,8 @@
 > 把中国的政策文件变成**结构化、可追溯、机器可读**的数据层。
 > 每条结论都带原始出处链接。没有引用，不予收录。
 >
-> 覆盖口径：**14 条已结构化（含条款级原文摘录）＋ 76 条为带一手链接的索引条目（`status: pending`，条款未补录）**。
-> 实时数字以 `index.json` 的 `count_by_status` 为准；pending 条目**不得**用于任何条款性表述。
+> 覆盖口径：**`index.json` 的 `count_by_status.structured` 条已结构化（含条款级原文摘录）＋ 其余为带一手链接的索引条目（`status: pending`，条款未补录）**。
+> 实时数字以 `index.json` 的 `count_by_status` 为准（本句不硬编码会漂移的数字）；pending 条目**不得**用于任何条款性表述。
 
 A machine-readable, source-cited index of Chinese policy documents — built for humans **and AI agents**.
 

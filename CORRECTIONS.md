@@ -6,6 +6,25 @@
 
 ---
 
+## 2026-12-21
+
+### C-006 · 两条一手来源链接 404，改指发文机关官网原文（数据源失效）
+
+- **位置**：`data/2024/2024-04-18-doc-c2bdecd5.md`、`data/2025/2025-11-06-ai-plus.md`、`state/seen.json`、`catalog/2024-now-central-policies.md`
+- **现象**：外链巡检连续 4 次（Issue #5 / #8 / #11 / #12）报出 2 条 `404` 死链：
+  - `https://www.gov.cn/zhengce/zhengceku/202404/content_6946071.htm`（工信厅企业函〔2024〕142号）
+  - `https://www.gov.cn/zhengce/zhengceku/202511/content_7047250.htm`（工信厅科函〔2025〕427号）
+  - 实测：gov.cn 检索接口**仍索引**这两个 URL，但页面抓取返回 404。
+- **错误性质**：**数据源失效**（页面上游下线），不是记录写错。
+- **修正**：一手来源改指发文机关官网（工业和信息化部）的同文件页面；发文字号、标题、成文日期经页面逐字核验一致：
+  - `https://www.miit.gov.cn/jgsj/qyj/wjfb/art/2024/art_a59798179a2246568cb53e68dff4f6c2.html`
+  - `https://www.miit.gov.cn/jgsj/kjs/wjfb/art/2025/art_a8465500de45444dbea19e8064d97ffc.html`
+  - `state/seen.json` 中的键（URL）随之迁移（旧键删除，新键写入，避免每次巡检重扫），并记录 `url_replaced_from`。
+  - 重建 `catalog/2024-now-central-policies.md` 与 `index.json`。
+- **未改动**：标题、日期、发文字号、`status`；不恢复也不引用已 404 的 gov.cn 链接。
+
+---
+
 ## 2026-11-21
 
 ### C-005 · 巡检把 2024 年旧文当「新政策」（工程缺陷 / 可信度）
